@@ -810,9 +810,43 @@
   </section>
 
   <!-- ============================================================== -->
-  <!-- 7. DECLARAÇÃO FINAL & VÍDEO EM LOOP (ESTILO GIF)               -->
+  <!-- 7. UM VÍDEO ESPECIAL (PLAYER INCORPORADO)                      -->
   <!-- ============================================================== -->
-  <section id="declaracao" class="py-20 px-4 sm:px-6 relative bg-white/40 overflow-hidden">
+  <section id="video" class="py-20 px-4 sm:px-6 relative bg-white/40 overflow-hidden">
+    <div class="max-w-4xl mx-auto">
+
+      <div class="text-center mb-12" data-aos="fade-up">
+        <div class="inline-flex items-center gap-1.5 text-dourado-dark text-xs sm:text-sm tracking-widest uppercase font-semibold mb-2">
+          <i data-lucide="play-circle" class="w-4 h-4"></i> Momento Especial
+        </div>
+        <h2 class="font-serif text-3xl sm:text-4xl text-texto font-bold">
+          Um Vídeo Para Você
+        </h2>
+        <div class="w-16 h-0.5 bg-dourado/60 mx-auto mt-3 rounded-full"></div>
+      </div>
+
+      <!-- Moldura simples e responsiva para assistir na própria página -->
+      <div data-aos="zoom-in" data-aos-duration="1000" class="max-w-3xl mx-auto p-2 sm:p-3 bg-white rounded-3xl shadow-suave border border-dourado/30">
+        <div class="relative w-full aspect-video overflow-hidden rounded-2xl bg-black">
+          <iframe
+            class="w-full h-full"
+            src="https://www.youtube.com/embed/pSMO-EpNhDo?rel=0"
+            title="Um Vídeo Para Você"
+            frameborder="0"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            referrerpolicy="strict-origin-when-cross-origin"
+            allowfullscreen
+          ></iframe>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ============================================================== -->
+  <!-- 8. DECLARAÇÃO FINAL & VÍDEO EM LOOP (ESTILO GIF)               -->
+  <!-- ============================================================== -->
+  <section id="declaracao" class="py-20 px-4 sm:px-6 relative overflow-hidden">
     <div class="max-w-3xl mx-auto text-center flex flex-col items-center">
       
       <div data-aos="fade-up" class="mb-10">
