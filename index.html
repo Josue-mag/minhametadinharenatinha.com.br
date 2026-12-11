@@ -1,0 +1,1227 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Renata Andrade Tavares Rogê • Minha Metadinha</title>
+  <meta name="description" content="Site de homenagem para Renata Andrade Tavares Rogê em comemoração de 1 ano de namoro." />
+  
+  <!-- Google Fonts: Playfair Display, Inter & Caveat -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;600;700&family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS via CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            creme: '#FAF7F2',
+            'creme-card': '#FFFDF9',
+            dourado: {
+              DEFAULT: '#C9A877',
+              light: '#E2CEAF',
+              dark: '#9F7C49'
+            },
+            lavanda: {
+              DEFAULT: '#E8D5E8',
+              light: '#F5ECF5',
+              dark: '#CDB4CD'
+            },
+            texto: '#2C2C2C',
+            'texto-suave': '#6E6760'
+          },
+          fontFamily: {
+            serif: ['"Playfair Display"', 'serif'],
+            sans: ['Inter', 'sans-serif'],
+            handwriting: ['Caveat', 'cursive']
+          },
+          boxShadow: {
+            'suave': '0 10px 30px -5px rgba(201, 168, 119, 0.12), 0 4px 12px -2px rgba(44, 44, 44, 0.04)',
+            'card-hover': '0 20px 35px -5px rgba(201, 168, 119, 0.22), 0 8px 16px -4px rgba(44, 44, 44, 0.06)'
+          }
+        }
+      }
+    }
+  </script>
+
+  <!-- Lucide Icons via CDN -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <!-- AOS (Animate On Scroll) via CDN -->
+  <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+
+  <style>
+    /* Estilos personalizados refinados */
+    body {
+      background-color: #FAF7F2;
+      color: #2C2C2C;
+      font-family: 'Inter', sans-serif;
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* Pulso suave de coração */
+    @keyframes heartBeat {
+      0%, 100% { transform: scale(1); }
+      14% { transform: scale(1.15); }
+      28% { transform: scale(1); }
+      42% { transform: scale(1.15); }
+      70% { transform: scale(1); }
+    }
+
+    .animate-heartbeat {
+      animation: heartBeat 2.4s infinite ease-in-out;
+    }
+
+    /* Visual de Papel de Carta */
+    .papel-carta {
+      background-color: #FFFDF9;
+      background-image: radial-gradient(#e7dac4 0.75px, transparent 0.75px);
+      background-size: 16px 16px;
+      box-shadow: 0 15px 40px rgba(201, 168, 119, 0.18), 0 2px 10px rgba(0, 0, 0, 0.04);
+      position: relative;
+    }
+
+    .papel-carta::before {
+      content: "";
+      position: absolute;
+      inset: 8px;
+      border: 1px dashed rgba(201, 168, 119, 0.45);
+      pointer-events: none;
+      border-radius: 12px;
+    }
+
+    /* Envelope 3D */
+    .envelope-wrapper {
+      perspective: 1000px;
+    }
+
+    .envelope-flap {
+      transform-origin: top center;
+      transition: transform 0.8s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+
+    .envelope-open .envelope-flap {
+      transform: rotateX(180deg);
+      z-index: 1;
+    }
+
+    /* Rolagem suave e barra de rolagem estética */
+    ::-webkit-scrollbar {
+      width: 8px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #FAF7F2;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #DFCBB5;
+      border-radius: 4px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #C9A877;
+    }
+  </style>
+</head>
+<body class="selection:bg-lavanda selection:text-texto">
+
+  <!-- ============================================================== -->
+  <!-- 1. TOPO (HERO)                                                 -->
+  <!-- ============================================================== -->
+  <header class="relative min-h-[92vh] flex items-center justify-center px-4 sm:px-6 pt-12 pb-20 overflow-hidden">
+    <!-- Luzes de fundo decorativas e sutis -->
+    <div class="absolute top-10 left-1/2 -translate-x-1/2 w-80 sm:w-96 h-80 sm:h-96 bg-lavanda/40 rounded-full blur-3xl pointer-events-none -z-10"></div>
+    <div class="absolute top-40 -left-10 w-60 h-60 bg-dourado/15 rounded-full blur-3xl pointer-events-none -z-10"></div>
+    <div class="absolute bottom-10 -right-10 w-72 h-72 bg-lavanda-light/60 rounded-full blur-3xl pointer-events-none -z-10"></div>
+
+    <div class="max-w-4xl mx-auto text-center flex flex-col items-center">
+      
+      <!-- Selo comemorativo superior -->
+      <div data-aos="fade-down" data-aos-duration="1000" class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-lavanda/60 border border-lavanda-dark/30 text-texto text-xs sm:text-sm font-medium tracking-wide shadow-sm mb-6">
+        <i data-lucide="sparkles" class="w-4 h-4 text-dourado-dark"></i>
+        <span>1 Ano de Amor • Celebrando Nós</span>
+        <i data-lucide="heart" class="w-3.5 h-3.5 text-dourado-dark fill-dourado-dark"></i>
+      </div>
+
+      <!-- Nome completo da namorada em destaque -->
+      <h1 data-aos="fade-up" data-aos-duration="1100" class="font-serif text-3xl sm:text-5xl md:text-6xl text-texto font-bold tracking-tight leading-tight sm:leading-tight mb-4">
+        Renata Andrade Tavares Rogê
+      </h1>
+
+      <!-- Versículo bíblico em destaque -->
+      <div data-aos="fade-up" data-aos-delay="150" data-aos-duration="1100" class="max-w-2xl mx-auto mb-8">
+        <p class="font-serif italic text-base sm:text-xl text-dourado-dark leading-relaxed">
+          &ldquo;Mulher virtuosa, quem a achará? O seu valor muito excede o de finas joias.&rdquo;
+        </p>
+        <p class="text-xs sm:text-sm text-texto-suave font-medium tracking-wider uppercase mt-2">
+          Provérbios 31:10
+        </p>
+      </div>
+
+      <!-- Fotografia principal do casal com moldura elegante -->
+      <div data-aos="zoom-in" data-aos-delay="250" data-aos-duration="1200" class="relative group my-4 mb-8">
+        <!-- Borda decorativa dourada externa -->
+        <div class="absolute -inset-2 bg-gradient-to-tr from-dourado/30 via-lavanda to-dourado/40 rounded-3xl blur-sm opacity-80 group-hover:opacity-100 transition duration-700"></div>
+        
+        <div class="relative p-2 sm:p-2.5 bg-white rounded-3xl shadow-suave border border-dourado/30">
+          <div class="overflow-hidden rounded-2xl w-[280px] sm:w-[340px] md:w-[380px] h-[360px] sm:h-[440px] md:h-[480px]">
+            <img 
+              src="assets/foto17.jpg" 
+              alt="Renata e Josué" 
+              class="w-full h-full object-cover object-center transform group-hover:scale-105 transition-transform duration-700 ease-out"
+              loading="eager"
+            />
+          </div>
+
+          <!-- Badge flutuante na foto -->
+          <div class="absolute -bottom-3 -right-2 sm:-right-4 bg-white/95 backdrop-blur-sm px-4 py-2 rounded-2xl shadow-md border border-dourado/30 flex items-center gap-2">
+            <span class="text-xs sm:text-sm font-semibold text-texto">Minha Metadinha</span>
+            <i data-lucide="heart" class="w-4 h-4 text-dourado-dark fill-dourado"></i>
+          </div>
+        </div>
+      </div>
+
+      <!-- Pequena introdução sobre a comemoração de 1 ano de namoro -->
+      <div data-aos="fade-up" data-aos-delay="350" data-aos-duration="1100" class="max-w-2xl text-center px-4 mb-8">
+        <p class="text-texto text-sm sm:text-base leading-relaxed font-light">
+          Hoje celebramos <strong>365 dias</strong> de uma história que transformou a minha vida. 
+          Um ano de sorrisos compartilhados, mãos dadas nos dias fáceis e difíceis, 
+          e a doce certeza de que cada momento contigo é um presente de Deus para a minha vida. Te amo ❤️
+        </p>
+      </div>
+
+      <!-- Selos com qualidades dela -->
+      <div data-aos="fade-up" data-aos-delay="450" data-aos-duration="1100" class="flex flex-wrap justify-center gap-2 sm:gap-2.5 max-w-xl">
+        <span class="px-3.5 py-1.5 rounded-full bg-white/90 border border-lavanda-dark/40 text-texto text-xs sm:text-sm shadow-sm flex items-center gap-1.5 hover:bg-lavanda-light transition">
+          <i data-lucide="sparkles" class="w-3.5 h-3.5 text-dourado"></i> Carinhosa
+        </span>
+        <span class="px-3.5 py-1.5 rounded-full bg-white/90 border border-lavanda-dark/40 text-texto text-xs sm:text-sm shadow-sm flex items-center gap-1.5 hover:bg-lavanda-light transition">
+          <i data-lucide="star" class="w-3.5 h-3.5 text-dourado"></i> Inteligente
+        </span>
+        <span class="px-3.5 py-1.5 rounded-full bg-white/90 border border-lavanda-dark/40 text-texto text-xs sm:text-sm shadow-sm flex items-center gap-1.5 hover:bg-lavanda-light transition">
+          <i data-lucide="sun" class="w-3.5 h-3.5 text-dourado"></i> Incrível
+        </span>
+        <span class="px-3.5 py-1.5 rounded-full bg-white/90 border border-lavanda-dark/40 text-texto text-xs sm:text-sm shadow-sm flex items-center gap-1.5 hover:bg-lavanda-light transition">
+          <i data-lucide="shield-check" class="w-3.5 h-3.5 text-dourado"></i> Companheira
+        </span>
+        <span class="px-3.5 py-1.5 rounded-full bg-white/90 border border-lavanda-dark/40 text-texto text-xs sm:text-sm shadow-sm flex items-center gap-1.5 hover:bg-lavanda-light transition">
+          <i data-lucide="gem" class="w-3.5 h-3.5 text-dourado"></i> Determinada
+        </span>
+        <span class="px-3.5 py-1.5 rounded-full bg-white/90 border border-lavanda-dark/40 text-texto text-xs sm:text-sm shadow-sm flex items-center gap-1.5 hover:bg-lavanda-light transition">
+          <i data-lucide="heart" class="w-3.5 h-3.5 text-dourado fill-dourado/30"></i> Amor da Minha Vida
+        </span>
+      </div>
+
+      <!-- Indicador sutil de rolagem -->
+      <a href="#contador" class="mt-12 text-dourado-dark hover:text-texto transition-colors flex flex-col items-center gap-1 text-xs tracking-wider uppercase font-medium">
+        <span>Conheça Nossa História</span>
+        <i data-lucide="chevron-down" class="w-4 h-4 animate-bounce"></i>
+      </a>
+    </div>
+  </header>
+
+  <!-- ============================================================== -->
+  <!-- 2. CONTADOR DO NOSSO AMOR                                      -->
+  <!-- ============================================================== -->
+  <section id="contador" class="py-20 px-4 sm:px-6 relative">
+    <div class="max-w-4xl mx-auto">
+      
+      <div class="text-center mb-12" data-aos="fade-up">
+        <div class="inline-flex items-center gap-1.5 text-dourado-dark text-xs sm:text-sm tracking-widest uppercase font-semibold mb-2">
+          <i data-lucide="clock" class="w-4 h-4"></i> O Tempo ao Seu Lado
+        </div>
+        <h2 class="font-serif text-3xl sm:text-4xl text-texto font-bold">
+          Contador do Nosso Amor
+        </h2>
+        <div class="w-16 h-0.5 bg-dourado/60 mx-auto mt-3 mb-4 rounded-full"></div>
+        <p class="text-texto-suave text-sm sm:text-base max-w-lg mx-auto">
+          Cada batimento cardíaco, cada minuto contado e a contínua certeza de que o amor se multiplica.
+        </p>
+      </div>
+
+      <!-- Container do Contador -->
+      <div data-aos="zoom-in" data-aos-duration="1000" class="p-6 sm:p-10 rounded-3xl bg-white/80 backdrop-blur-md shadow-suave border border-dourado/20">
+        
+        <!-- Grid com os blocos de contagem -->
+        <div class="grid grid-cols-2 sm:grid-cols-4 md:grid-cols-7 gap-3 sm:gap-4 text-center">
+          
+          <!-- Anos -->
+          <div class="p-4 rounded-2xl bg-creme border border-dourado/15 flex flex-col items-center justify-center">
+            <span id="anos" class="font-serif text-3xl sm:text-4xl text-dourado-dark font-bold leading-none">0</span>
+            <span class="text-[11px] sm:text-xs text-texto-suave uppercase tracking-wider mt-2 font-medium">Anos</span>
+          </div>
+
+          <!-- Meses -->
+          <div class="p-4 rounded-2xl bg-creme border border-dourado/15 flex flex-col items-center justify-center">
+            <span id="meses" class="font-serif text-3xl sm:text-4xl text-dourado-dark font-bold leading-none">0</span>
+            <span class="text-[11px] sm:text-xs text-texto-suave uppercase tracking-wider mt-2 font-medium">Meses</span>
+          </div>
+
+          <!-- Semanas -->
+          <div class="p-4 rounded-2xl bg-creme border border-dourado/15 flex flex-col items-center justify-center">
+            <span id="semanas" class="font-serif text-3xl sm:text-4xl text-dourado-dark font-bold leading-none">0</span>
+            <span class="text-[11px] sm:text-xs text-texto-suave uppercase tracking-wider mt-2 font-medium">Semanas</span>
+          </div>
+
+          <!-- Dias -->
+          <div class="p-4 rounded-2xl bg-creme border border-dourado/15 flex flex-col items-center justify-center">
+            <span id="dias" class="font-serif text-3xl sm:text-4xl text-dourado-dark font-bold leading-none">0</span>
+            <span class="text-[11px] sm:text-xs text-texto-suave uppercase tracking-wider mt-2 font-medium">Dias</span>
+          </div>
+
+          <!-- Horas -->
+          <div class="p-4 rounded-2xl bg-creme border border-dourado/15 flex flex-col items-center justify-center">
+            <span id="horas" class="font-serif text-3xl sm:text-4xl text-dourado-dark font-bold leading-none">00</span>
+            <span class="text-[11px] sm:text-xs text-texto-suave uppercase tracking-wider mt-2 font-medium">Horas</span>
+          </div>
+
+          <!-- Minutos -->
+          <div class="p-4 rounded-2xl bg-creme border border-dourado/15 flex flex-col items-center justify-center">
+            <span id="minutos" class="font-serif text-3xl sm:text-4xl text-dourado-dark font-bold leading-none">00</span>
+            <span class="text-[11px] sm:text-xs text-texto-suave uppercase tracking-wider mt-2 font-medium">Minutos</span>
+          </div>
+
+          <!-- Segundos -->
+          <div class="p-4 rounded-2xl bg-creme border border-dourado/15 flex flex-col items-center justify-center col-span-2 sm:col-span-1">
+            <span id="segundos" class="font-serif text-3xl sm:text-4xl text-dourado-dark font-bold leading-none">00</span>
+            <span class="text-[11px] sm:text-xs text-texto-suave uppercase tracking-wider mt-2 font-medium">Segundos</span>
+          </div>
+
+        </div>
+
+        <!-- Versículo especial abaixo do contador -->
+        <div class="mt-8 pt-6 border-t border-dourado/15 text-center">
+          <p class="font-serif italic text-base sm:text-lg text-texto max-w-2xl mx-auto leading-relaxed">
+            &ldquo;¹ Tudo tem o seu tempo determinado, e há tempo para todo propósito debaixo do céu&hellip; ¹¹ Tudo fez Deus formoso no seu devido tempo; também pôs a eternidade no coração do homem, sem que este possa descobrir as obras que Deus fez desde o princípio até ao fim.&rdquo;
+          </p>
+          <p class="text-xs sm:text-sm text-dourado-dark mt-2.5 tracking-wider uppercase font-semibold">
+            Eclesiastes 3:1-11
+          </p>
+          <p class="text-[11px] text-texto-suave mt-1.5 tracking-wide font-medium">
+            Atualizado em tempo real • Desde o início da nossa história
+          </p>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ============================================================== -->
+  <!-- 3. NOSSA HISTÓRIA EM CAPÍTULOS                                 -->
+  <!-- ============================================================== -->
+  <section id="capitulos" class="py-20 px-4 sm:px-6 relative bg-white/40">
+    <div class="max-w-4xl mx-auto">
+      
+      <div class="text-center mb-16" data-aos="fade-up">
+        <div class="inline-flex items-center gap-1.5 text-dourado-dark text-xs sm:text-sm tracking-widest uppercase font-semibold mb-2">
+          <i data-lucide="book-marked" class="w-4 h-4"></i> Nossos Momentos
+        </div>
+        <h2 class="font-serif text-3xl sm:text-4xl text-texto font-bold">
+          Nossa História em Capítulos
+        </h2>
+        <div class="w-16 h-0.5 bg-dourado/60 mx-auto mt-3 mb-4 rounded-full"></div>
+        <p class="text-texto-suave text-sm sm:text-base max-w-lg mx-auto">
+          Os marcos mais preciosos que construíram o caminho do nosso amor.
+        </p>
+      </div>
+
+      <!-- Linha do Tempo Vertical -->
+      <div class="relative">
+        <!-- Eixo vertical dourado -->
+        <div class="absolute left-6 sm:left-1/2 top-4 bottom-4 w-0.5 bg-gradient-to-b from-dourado/20 via-dourado to-dourado/20 -translate-x-1/2"></div>
+
+        <div class="space-y-12 sm:space-y-16">
+          
+          <!-- Capítulo 1 -->
+          <div class="relative flex flex-col sm:flex-row items-start sm:items-center group" data-aos="fade-up">
+            <!-- Marcador com ícone -->
+            <div class="absolute left-6 sm:left-1/2 -translate-x-1/2 w-12 h-12 rounded-full bg-white border-2 border-dourado shadow-md flex items-center justify-center z-10 text-dourado-dark group-hover:bg-dourado group-hover:text-white transition-colors duration-300">
+              <i data-lucide="compass" class="w-5 h-5"></i>
+            </div>
+            
+            <!-- Conteúdo à esquerda no desktop -->
+            <div class="ml-16 sm:ml-0 sm:w-1/2 sm:pr-12 text-left sm:text-right">
+              <span class="text-xs font-semibold uppercase tracking-wider text-dourado-dark">Capítulo I • O Início</span>
+              <h3 class="font-serif text-xl sm:text-2xl font-bold text-texto mt-1">Onde tudo começou</h3>
+              <p class="text-texto-suave text-sm mt-2 leading-relaxed">
+                Deus cruzou nossos caminhos de uma forma especial. Começamos nos aproximar e ter uma amizade incrível! Nossa primeira foto juntos.
+              </p>
+            </div>
+
+            <!-- Imagem opcional à direita no desktop -->
+            <div class="ml-16 sm:ml-0 sm:w-1/2 sm:pl-12 mt-4 sm:mt-0 flex sm:justify-start">
+              <div class="w-full max-w-[320px] sm:w-[340px] md:w-[380px] h-[240px] sm:h-[260px] md:h-[280px] overflow-hidden rounded-2xl shadow-suave border border-dourado/20 group-hover:shadow-card-hover transition duration-500">
+                <img src="assets/foto30.jpg" alt="Onde tudo começou - Nossa primeira foto juntos" class="w-full h-full object-cover object-center group-hover:scale-105 transition duration-500" loading="lazy" />
+              </div>
+            </div>
+          </div>
+
+          <!-- Capítulo 2 -->
+          <div class="relative flex flex-col sm:flex-row-reverse items-start sm:items-center group" data-aos="fade-up">
+            <div class="absolute left-6 sm:left-1/2 -translate-x-1/2 w-12 h-12 rounded-full bg-white border-2 border-dourado shadow-md flex items-center justify-center z-10 text-dourado-dark group-hover:bg-dourado group-hover:text-white transition-colors duration-300">
+              <i data-lucide="sparkles" class="w-5 h-5"></i>
+            </div>
+            
+            <div class="ml-16 sm:ml-0 sm:w-1/2 sm:pl-12 text-left">
+              <span class="text-xs font-semibold uppercase tracking-wider text-dourado-dark">Capítulo II • O Pedido</span>
+              <h3 class="font-serif text-xl sm:text-2xl font-bold text-texto mt-1">O pedido de namoro</h3>
+              <p class="text-texto-suave text-sm mt-2 leading-relaxed">
+                Foi em uma sexta-feira comum, onde fomos fazer um piquenique. Combinamos de fazer a trend do tik tok dos corações coloridos e chegou a vez do coração prata! Foi aí que... TCHARAM! &ldquo;Renata, você quer namorar comigo?&rdquo;.
+              </p>
+            </div>
+
+            <div class="ml-16 sm:ml-0 sm:w-1/2 sm:pr-12 mt-4 sm:mt-0 flex sm:justify-end">
+              <div class="w-full max-w-[320px] sm:w-[340px] md:w-[380px] h-[240px] sm:h-[260px] md:h-[280px] overflow-hidden rounded-2xl shadow-suave border border-dourado/20 group-hover:shadow-card-hover transition duration-500">
+                <img src="assets/foto12.jpg" alt="O pedido de namoro" class="w-full h-full object-cover object-center group-hover:scale-105 transition duration-500" loading="lazy" />
+              </div>
+            </div>
+          </div>
+
+          <!-- Capítulo 3 -->
+          <div class="relative flex flex-col sm:flex-row items-start sm:items-center group" data-aos="fade-up">
+            <div class="absolute left-6 sm:left-1/2 -translate-x-1/2 w-12 h-12 rounded-full bg-white border-2 border-dourado shadow-md flex items-center justify-center z-10 text-dourado-dark group-hover:bg-dourado group-hover:text-white transition-colors duration-300">
+              <i data-lucide="heart" class="w-5 h-5 fill-current"></i>
+            </div>
+            
+            <div class="ml-16 sm:ml-0 sm:w-1/2 sm:pr-12 text-left sm:text-right">
+              <span class="text-xs font-semibold uppercase tracking-wider text-dourado-dark">Capítulo III • Sintonia</span>
+              <h3 class="font-serif text-xl sm:text-2xl font-bold text-texto mt-1">Par de Jarro</h3>
+              <p class="text-texto-suave text-sm mt-2 leading-relaxed">
+                Sempre juntos e sempre combinando. Esses meses de namoro tem sido assim! Uma das formas mais divertidas de dividir a vida com você.
+              </p>
+            </div>
+
+            <div class="ml-16 sm:ml-0 sm:w-1/2 sm:pl-12 mt-4 sm:mt-0 flex sm:justify-start">
+              <div class="w-full max-w-[320px] sm:w-[340px] md:w-[380px] h-[240px] sm:h-[260px] md:h-[280px] overflow-hidden rounded-2xl shadow-suave border border-dourado/20 group-hover:shadow-card-hover transition duration-500">
+                <img src="assets/foto15.jpg" alt="Par de Jarro" class="w-full h-full object-cover object-center group-hover:scale-105 transition duration-500" loading="lazy" />
+              </div>
+            </div>
+          </div>
+
+          <!-- Capítulo 4 -->
+          <div class="relative flex flex-col sm:flex-row-reverse items-start sm:items-center group" data-aos="fade-up">
+            <div class="absolute left-6 sm:left-1/2 -translate-x-1/2 w-12 h-12 rounded-full bg-white border-2 border-dourado shadow-md flex items-center justify-center z-10 text-dourado-dark group-hover:bg-dourado group-hover:text-white transition-colors duration-300">
+              <i data-lucide="sparkles" class="w-5 h-5"></i>
+            </div>
+            
+            <div class="ml-16 sm:ml-0 sm:w-1/2 sm:pl-12 text-left">
+              <span class="text-xs font-semibold uppercase tracking-wider text-dourado-dark">Capítulo IV • A Virada</span>
+              <h3 class="font-serif text-xl sm:text-2xl font-bold text-texto mt-1">Primeiro Ano Novo Juntos</h3>
+              <p class="text-texto-suave text-sm mt-2 leading-relaxed">
+                Foi um momento muito especial. Eu nunca imaginaria que eu terminaria o ano namorando uma pessoa tão especial! Agradeço a Deus pelo presente pra vida toda!
+              </p>
+            </div>
+
+            <div class="ml-16 sm:ml-0 sm:w-1/2 sm:pr-12 mt-4 sm:mt-0 flex sm:justify-end">
+              <div class="w-full max-w-[320px] sm:w-[340px] md:w-[380px] h-[240px] sm:h-[260px] md:h-[280px] overflow-hidden rounded-2xl shadow-suave border border-dourado/20 group-hover:shadow-card-hover transition duration-500">
+                <img src="assets/foto13.jpg" alt="Primeiro Ano Novo Juntos" class="w-full h-full object-cover object-center group-hover:scale-105 transition duration-500" loading="lazy" />
+              </div>
+            </div>
+          </div>
+
+          <!-- Capítulo 5 -->
+          <div class="relative flex flex-col sm:flex-row items-start sm:items-center group" data-aos="fade-up">
+            <div class="absolute left-6 sm:left-1/2 -translate-x-1/2 w-12 h-12 rounded-full bg-white border-2 border-dourado shadow-md flex items-center justify-center z-10 text-dourado-dark group-hover:bg-dourado group-hover:text-white transition-colors duration-300">
+              <i data-lucide="map-pin" class="w-5 h-5"></i>
+            </div>
+            
+            <div class="ml-16 sm:ml-0 sm:w-1/2 sm:pr-12 text-left sm:text-right">
+              <span class="text-xs font-semibold uppercase tracking-wider text-dourado-dark">Capítulo V • Parceria</span>
+              <h3 class="font-serif text-xl sm:text-2xl font-bold text-texto mt-1">Nossas aventuras</h3>
+              <p class="text-texto-suave text-sm mt-2 leading-relaxed">
+                Passeios, momentos simples cozinhando, sorrindo e colecionando memórias. A vida é boa com você!
+              </p>
+            </div>
+
+            <div class="ml-16 sm:ml-0 sm:w-1/2 sm:pl-12 mt-4 sm:mt-0 flex sm:justify-start">
+              <div class="w-full max-w-[320px] sm:w-[340px] md:w-[380px] h-[240px] sm:h-[260px] md:h-[280px] overflow-hidden rounded-2xl shadow-suave border border-dourado/20 group-hover:shadow-card-hover transition duration-500">
+                <img src="assets/foto18.jpg" alt="Nossas aventuras" class="w-full h-full object-cover object-center group-hover:scale-105 transition duration-500" loading="lazy" />
+              </div>
+            </div>
+          </div>
+
+          <!-- Capítulo 6 -->
+          <div class="relative flex flex-col sm:flex-row-reverse items-start sm:items-center group" data-aos="fade-up">
+            <div class="absolute left-6 sm:left-1/2 -translate-x-1/2 w-12 h-12 rounded-full bg-white border-2 border-dourado shadow-md flex items-center justify-center z-10 text-dourado-dark group-hover:bg-dourado group-hover:text-white transition-colors duration-300">
+              <i data-lucide="crown" class="w-5 h-5"></i>
+            </div>
+            
+            <div class="ml-16 sm:ml-0 sm:w-1/2 sm:pl-12 text-left">
+              <span class="text-xs font-semibold uppercase tracking-wider text-dourado-dark">Capítulo VI • O Presente</span>
+              <h3 class="font-serif text-xl sm:text-2xl font-bold text-texto mt-1">Um ano de nós</h3>
+              <p class="text-texto-suave text-sm mt-2 leading-relaxed">
+                Olhar para trás e ver tudo o que vivemos e construímos juntos me enche de felicidade. Este é apenas o início do nosso para sempre.
+              </p>
+            </div>
+
+            <div class="ml-16 sm:ml-0 sm:w-1/2 sm:pr-12 mt-4 sm:mt-0 flex sm:justify-end">
+              <div class="w-full max-w-[320px] sm:w-[340px] md:w-[380px] h-[240px] sm:h-[260px] md:h-[280px] overflow-hidden rounded-2xl shadow-suave border border-dourado/20 group-hover:shadow-card-hover transition duration-500">
+                <img src="assets/foto20.jpg" alt="Um ano de nós" class="w-full h-full object-cover object-center group-hover:scale-105 transition duration-500" loading="lazy" />
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ============================================================== -->
+  <!-- 4. NOSSA ESSÊNCIA (6 CARTÕES DE QUALIDADES)                     -->
+  <!-- ============================================================== -->
+  <section id="essencia" class="py-20 px-4 sm:px-6 relative">
+    <div class="max-w-5xl mx-auto">
+      
+      <div class="text-center mb-14" data-aos="fade-up">
+        <div class="inline-flex items-center gap-1.5 text-dourado-dark text-xs sm:text-sm tracking-widest uppercase font-semibold mb-2">
+          <i data-lucide="sparkle" class="w-4 h-4"></i> O Que Te Torna Única
+        </div>
+        <h2 class="font-serif text-3xl sm:text-4xl text-texto font-bold">
+          Nossa Essência
+        </h2>
+        <div class="w-16 h-0.5 bg-dourado/60 mx-auto mt-3 mb-4 rounded-full"></div>
+        <p class="text-texto-suave text-sm sm:text-base max-w-lg mx-auto">
+          6 qualidades inesquecíveis que me fazem me apaixonar por você todos os dias. <em>(Clique em cada cartão para ler)</em>
+        </p>
+      </div>
+
+      <!-- Grade dos 6 cartões -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+        
+        <!-- Cartão 1: Carinhosa -->
+        <div 
+          onclick="abrirModalQualidade(0)" 
+          class="cursor-pointer group p-7 rounded-3xl bg-white border border-dourado/20 shadow-suave hover:shadow-card-hover hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between"
+          data-aos="fade-up" data-aos-delay="50"
+        >
+          <div>
+            <div class="w-12 h-12 rounded-2xl bg-lavanda/60 text-dourado-dark flex items-center justify-center mb-5 group-hover:bg-dourado group-hover:text-white transition-colors duration-300">
+              <i data-lucide="heart-handshake" class="w-6 h-6"></i>
+            </div>
+            <h3 class="font-serif text-2xl font-bold text-texto mb-2 group-hover:text-dourado-dark transition-colors">
+              Carinhosa
+            </h3>
+            <p class="text-texto-suave text-sm line-clamp-3">
+              O seu abraço tem o poder de acalmar qualquer tempestade!
+            </p>
+          </div>
+          <div class="mt-6 pt-4 border-t border-dourado/10 flex items-center justify-between text-xs font-semibold text-dourado-dark">
+            <span>Ler mensagem</span>
+            <i data-lucide="arrow-right" class="w-4 h-4 transform group-hover:translate-x-1 transition-transform"></i>
+          </div>
+        </div>
+
+        <!-- Cartão 2: Inteligente -->
+        <div 
+          onclick="abrirModalQualidade(1)" 
+          class="cursor-pointer group p-7 rounded-3xl bg-white border border-dourado/20 shadow-suave hover:shadow-card-hover hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between"
+          data-aos="fade-up" data-aos-delay="100"
+        >
+          <div>
+            <div class="w-12 h-12 rounded-2xl bg-lavanda/60 text-dourado-dark flex items-center justify-center mb-5 group-hover:bg-dourado group-hover:text-white transition-colors duration-300">
+              <i data-lucide="book-open" class="w-6 h-6"></i>
+            </div>
+            <h3 class="font-serif text-2xl font-bold text-texto mb-2 group-hover:text-dourado-dark transition-colors">
+              Inteligente
+            </h3>
+            <p class="text-texto-suave text-sm line-clamp-3">
+              Sua visão de mundo, e a sabedoria com que encara a vida me inspiram a ser uma pessoa melhor todos os dias.
+            </p>
+          </div>
+          <div class="mt-6 pt-4 border-t border-dourado/10 flex items-center justify-between text-xs font-semibold text-dourado-dark">
+            <span>Ler mensagem</span>
+            <i data-lucide="arrow-right" class="w-4 h-4 transform group-hover:translate-x-1 transition-transform"></i>
+          </div>
+        </div>
+
+        <!-- Cartão 3: Incrível -->
+        <div 
+          onclick="abrirModalQualidade(2)" 
+          class="cursor-pointer group p-7 rounded-3xl bg-white border border-dourado/20 shadow-suave hover:shadow-card-hover hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between"
+          data-aos="fade-up" data-aos-delay="150"
+        >
+          <div>
+            <div class="w-12 h-12 rounded-2xl bg-lavanda/60 text-dourado-dark flex items-center justify-center mb-5 group-hover:bg-dourado group-hover:text-white transition-colors duration-300">
+              <i data-lucide="sparkles" class="w-6 h-6"></i>
+            </div>
+            <h3 class="font-serif text-2xl font-bold text-texto mb-2 group-hover:text-dourado-dark transition-colors">
+              Incrível
+            </h3>
+            <p class="text-texto-suave text-sm line-clamp-3">
+              Tudo o que você faz carrega uma marca de excelência e brilho natural. É impossível não se deslumbrar com a sua presença.
+            </p>
+          </div>
+          <div class="mt-6 pt-4 border-t border-dourado/10 flex items-center justify-between text-xs font-semibold text-dourado-dark">
+            <span>Ler mensagem</span>
+            <i data-lucide="arrow-right" class="w-4 h-4 transform group-hover:translate-x-1 transition-transform"></i>
+          </div>
+        </div>
+
+        <!-- Cartão 4: Companheira -->
+        <div 
+          onclick="abrirModalQualidade(3)" 
+          class="cursor-pointer group p-7 rounded-3xl bg-white border border-dourado/20 shadow-suave hover:shadow-card-hover hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between"
+          data-aos="fade-up" data-aos-delay="200"
+        >
+          <div>
+            <div class="w-12 h-12 rounded-2xl bg-lavanda/60 text-dourado-dark flex items-center justify-center mb-5 group-hover:bg-dourado group-hover:text-white transition-colors duration-300">
+              <i data-lucide="shield-check" class="w-6 h-6"></i>
+            </div>
+            <h3 class="font-serif text-2xl font-bold text-texto mb-2 group-hover:text-dourado-dark transition-colors">
+              Companheira
+            </h3>
+            <p class="text-texto-suave text-sm line-clamp-3">
+              Meu porto seguro em qualquer momento. Com você ao meu lado, tenho a certeza de que qualquer desafio se torna pequeno.
+            </p>
+          </div>
+          <div class="mt-6 pt-4 border-t border-dourado/10 flex items-center justify-between text-xs font-semibold text-dourado-dark">
+            <span>Ler mensagem</span>
+            <i data-lucide="arrow-right" class="w-4 h-4 transform group-hover:translate-x-1 transition-transform"></i>
+          </div>
+        </div>
+
+        <!-- Cartão 5: Determinada -->
+        <div 
+          onclick="abrirModalQualidade(4)" 
+          class="cursor-pointer group p-7 rounded-3xl bg-white border border-dourado/20 shadow-suave hover:shadow-card-hover hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between"
+          data-aos="fade-up" data-aos-delay="250"
+        >
+          <div>
+            <div class="w-12 h-12 rounded-2xl bg-lavanda/60 text-dourado-dark flex items-center justify-center mb-5 group-hover:bg-dourado group-hover:text-white transition-colors duration-300">
+              <i data-lucide="target" class="w-6 h-6"></i>
+            </div>
+            <h3 class="font-serif text-2xl font-bold text-texto mb-2 group-hover:text-dourado-dark transition-colors">
+              Determinada
+            </h3>
+            <p class="text-texto-suave text-sm line-clamp-3">
+              Sua garra e foco para alcançar cada sonho são admiráveis. Você não desiste, e ver você vencer me enche de orgulho.
+            </p>
+          </div>
+          <div class="mt-6 pt-4 border-t border-dourado/10 flex items-center justify-between text-xs font-semibold text-dourado-dark">
+            <span>Ler mensagem</span>
+            <i data-lucide="arrow-right" class="w-4 h-4 transform group-hover:translate-x-1 transition-transform"></i>
+          </div>
+        </div>
+
+        <!-- Cartão 6: Iluminada -->
+        <div 
+          onclick="abrirModalQualidade(5)" 
+          class="cursor-pointer group p-7 rounded-3xl bg-white border border-dourado/20 shadow-suave hover:shadow-card-hover hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between"
+          data-aos="fade-up" data-aos-delay="300"
+        >
+          <div>
+            <div class="w-12 h-12 rounded-2xl bg-lavanda/60 text-dourado-dark flex items-center justify-center mb-5 group-hover:bg-dourado group-hover:text-white transition-colors duration-300">
+              <i data-lucide="sun" class="w-6 h-6"></i>
+            </div>
+            <h3 class="font-serif text-2xl font-bold text-texto mb-2 group-hover:text-dourado-dark transition-colors">
+              Iluminada
+            </h3>
+            <p class="text-texto-suave text-sm line-clamp-3">
+              Você carrega uma energia radiante que contagia qualquer ambiente. O seu sorriso é a luz mais bonita que já vi.
+            </p>
+          </div>
+          <div class="mt-6 pt-4 border-t border-dourado/10 flex items-center justify-between text-xs font-semibold text-dourado-dark">
+            <span>Ler mensagem</span>
+            <i data-lucide="arrow-right" class="w-4 h-4 transform group-hover:translate-x-1 transition-transform"></i>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Modal Interativo de Qualidade -->
+  <div id="modalQualidade" class="fixed inset-0 z-50 bg-black/60 backdrop-blur-sm hidden items-center justify-center p-4 transition-opacity">
+    <div class="bg-creme-card max-w-lg w-full rounded-3xl p-6 sm:p-8 border border-dourado/30 shadow-card-hover relative" onclick="event.stopPropagation()">
+      <button onclick="fecharModalQualidade()" class="absolute top-5 right-5 w-9 h-9 rounded-full bg-lavanda/60 hover:bg-lavanda text-texto flex items-center justify-center transition">
+        <i data-lucide="x" class="w-5 h-5"></i>
+      </button>
+      <div id="modalIcone" class="w-14 h-14 rounded-2xl bg-lavanda text-dourado-dark flex items-center justify-center mb-4 text-2xl">
+        <i data-lucide="heart" class="w-7 h-7"></i>
+      </div>
+      <h3 id="modalTitulo" class="font-serif text-2xl sm:text-3xl font-bold text-texto mb-3">Qualidade</h3>
+      <div class="w-12 h-0.5 bg-dourado mb-4 rounded-full"></div>
+      <p id="modalMensagem" class="text-texto-suave text-base sm:text-lg leading-relaxed font-light">
+        Mensagem personalizada detalhada.
+      </p>
+      <div class="mt-6 pt-4 border-t border-dourado/15 flex justify-end">
+        <button onclick="fecharModalQualidade()" class="px-5 py-2 rounded-full bg-dourado text-white text-xs uppercase tracking-wider font-semibold hover:bg-dourado-dark transition shadow-sm">
+          Fechar
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ============================================================== -->
+  <!-- 5. NOSSA GALERIA DE FOTOGRAFIAS                                -->
+  <!-- ============================================================== -->
+  <section id="galeria" class="py-20 px-4 sm:px-6 relative bg-white/40">
+    <div class="max-w-6xl mx-auto">
+      
+      <div class="text-center mb-14" data-aos="fade-up">
+        <div class="inline-flex items-center gap-1.5 text-dourado-dark text-xs sm:text-sm tracking-widest uppercase font-semibold mb-2">
+          <i data-lucide="camera" class="w-4 h-4"></i> Álbum de Memórias
+        </div>
+        <h2 class="font-serif text-3xl sm:text-4xl text-texto font-bold">
+          Nossa Galeria de Fotografias
+        </h2>
+        <div class="w-16 h-0.5 bg-dourado/60 mx-auto mt-3 mb-4 rounded-full"></div>
+        <p class="text-texto-suave text-sm sm:text-base max-w-lg mx-auto">
+          Retratos eternizados do nosso amor. Clique em qualquer foto para ampliar e navegar.
+        </p>
+      </div>
+
+      <!-- Grade de Fotos com composições harmônicas -->
+      <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-3 sm:gap-4" id="galeriaGrid">
+        <!-- Itens inseridos dinamicamente ou listados via template -->
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Lightbox Modal da Galeria -->
+  <div id="lightboxModal" class="fixed inset-0 z-50 bg-black/90 backdrop-blur-md hidden flex-col items-center justify-center p-4 select-none">
+    
+    <!-- Botão Fechar -->
+    <button onclick="fecharLightbox()" class="absolute top-5 right-5 text-white/80 hover:text-white bg-white/10 hover:bg-white/20 p-2.5 rounded-full backdrop-blur-md transition z-20" title="Fechar (Esc)">
+      <i data-lucide="x" class="w-6 h-6"></i>
+    </button>
+
+    <!-- Botão Anterior -->
+    <button onclick="fotoAnterior()" class="absolute left-3 sm:left-6 top-1/2 -translate-y-1/2 text-white/80 hover:text-white bg-white/10 hover:bg-white/20 p-3 sm:p-4 rounded-full backdrop-blur-md transition z-20" title="Anterior (Seta Esquerda)">
+      <i data-lucide="chevron-left" class="w-6 h-6 sm:w-8 sm:h-8"></i>
+    </button>
+
+    <!-- Botão Próxima -->
+    <button onclick="proximaFoto()" class="absolute right-3 sm:right-6 top-1/2 -translate-y-1/2 text-white/80 hover:text-white bg-white/10 hover:bg-white/20 p-3 sm:p-4 rounded-full backdrop-blur-md transition z-20" title="Próxima (Seta Direita)">
+      <i data-lucide="chevron-right" class="w-6 h-6 sm:w-8 sm:h-8"></i>
+    </button>
+
+    <!-- Container da Imagem -->
+    <div class="max-w-4xl max-h-[75vh] sm:max-h-[80vh] flex items-center justify-center overflow-hidden rounded-2xl shadow-2xl relative">
+      <img id="lightboxImg" src="" alt="Foto ampliada" class="max-w-full max-h-[75vh] sm:max-h-[80vh] object-contain rounded-xl transition duration-300" />
+    </div>
+
+    <!-- Legenda e Contador -->
+    <div class="text-center mt-4 text-white max-w-lg px-4">
+      <p id="lightboxLegenda" class="font-serif text-sm sm:text-base italic text-creme"></p>
+      <p id="lightboxContador" class="text-xs text-white/60 mt-1 uppercase tracking-widest font-mono"></p>
+    </div>
+  </div>
+
+  <!-- ============================================================== -->
+  <!-- 6. UMA CARTA PARA VOCÊ (ENVELOPE INTERATIVO)                   -->
+  <!-- ============================================================== -->
+  <section id="carta" class="py-24 px-4 sm:px-6 relative overflow-hidden">
+    <!-- Decoração suave de fundo -->
+    <div class="absolute -bottom-20 left-1/2 -translate-x-1/2 w-[500px] h-[500px] bg-lavanda/30 rounded-full blur-3xl pointer-events-none -z-10"></div>
+
+    <div class="max-w-3xl mx-auto">
+      
+      <div class="text-center mb-14" data-aos="fade-up">
+        <div class="inline-flex items-center gap-1.5 text-dourado-dark text-xs sm:text-sm tracking-widest uppercase font-semibold mb-2">
+          <i data-lucide="heart" class="w-4 h-4 fill-dourado"></i> Palavras do Coração
+        </div>
+        <h2 class="font-serif text-3xl sm:text-4xl text-texto font-bold">
+          Uma Carta para o meu Amor
+        </h2>
+        <div class="w-16 h-0.5 bg-dourado/60 mx-auto mt-3 mb-4 rounded-full"></div>
+        <p class="text-texto-suave text-sm sm:text-base max-w-md mx-auto">
+          Um pedaço do meu amor escrito especialmente para o amor da minha vida.
+        </p>
+      </div>
+
+      <!-- Container do Envelope / Carta -->
+      <div class="envelope-wrapper flex flex-col items-center">
+        
+        <!-- Estado 1: Envelope Fechado -->
+        <div id="envelopeCard" data-aos="zoom-in" class="w-full max-w-md bg-[#F4EDE2] p-8 sm:p-12 rounded-3xl shadow-suave border border-dourado/30 text-center relative flex flex-col items-center transition-all duration-500">
+          
+          <div class="w-16 h-16 rounded-full bg-dourado/20 border-2 border-dourado text-dourado-dark flex items-center justify-center mb-6 shadow-sm">
+            <i data-lucide="mail" class="w-8 h-8"></i>
+          </div>
+
+          <h3 class="font-serif text-2xl font-bold text-texto mb-2">Para: Renata Rogê</h3>
+          <p class="text-xs uppercase tracking-widest text-dourado-dark font-semibold mb-8">
+            Comemoração de 1 Ano • Fechada com Amor
+          </p>
+
+          <button 
+            onclick="abrirCarta()" 
+            class="px-8 py-3.5 rounded-full bg-dourado hover:bg-dourado-dark text-white font-medium text-sm tracking-wide shadow-md hover:shadow-lg transition-all duration-300 flex items-center gap-2 group transform hover:scale-105"
+          >
+            <span>Abrir Minha Carta</span>
+            <i data-lucide="heart" class="w-4 h-4 fill-white group-hover:animate-ping"></i>
+          </button>
+        </div>
+
+        <!-- Estado 2: Carta Aberta (inicialmente oculta com animação) -->
+        <div id="cartaAberta" class="hidden w-full papel-carta p-8 sm:p-14 rounded-3xl shadow-2xl border border-dourado/30 relative transform transition-all duration-700 ease-out">
+          
+          <!-- Selo decorativo superior da carta -->
+          <div class="text-center mb-8">
+            <span class="inline-block px-4 py-1 rounded-full bg-lavanda/60 text-texto text-xs tracking-widest uppercase font-semibold">
+              1 Ano de Nós Dois
+            </span>
+            <h4 class="font-serif text-2xl sm:text-3xl text-texto font-bold mt-3">
+              Renata, amor da minha vida,
+            </h4>
+          </div>
+
+          <!-- Texto com tipografia manuscrita envolvente e delicada -->
+          <div class="font-handwriting text-2xl sm:text-3xl text-texto leading-relaxed space-y-6">
+            <p>
+              Parece que foi ontem que olhei nos seus olhos pela primeira vez e senti algo completamente diferente no peito. Um ano se passou &mdash; trezentos e sessenta e cinco dias de um amor leve, paciente, companheiro e profundamente transformador.
+            </p>
+            <p>
+              Você trouxe calmaria para os meus dias agitados e fez com que as menores coisas da vida ganhassem um significado novo. Cada detalhe seu me fascina: o som da sua risada, o jeito concentrado quando está focada em algo importante, a doçura com que cuida de quem ama, e a força imensa que você carrega dentro de você. Louvo a Deus pela sua vida e por ter te colocado na minha. Você é sempre um exemplo de alguém firme na fé em Cristo.
+            </p>
+            <p>
+              Obrigado por ser meu abrigo, minha melhor amiga, minha maior conselheira e o amor da minha vida. Que este seja apenas o começo da nossa caminhada juntos.
+            </p>
+          </div>
+
+          <!-- Assinatura ao final -->
+          <div class="mt-10 pt-6 border-t border-dourado/20 flex flex-col sm:flex-row justify-between items-start sm:items-end gap-4">
+            <div>
+              <p class="text-xs uppercase tracking-wider text-dourado-dark font-semibold">Com todo o meu amor e devoção,</p>
+              <p class="font-serif text-xl sm:text-2xl text-texto font-bold mt-1">Josué</p>
+            </div>
+            
+            <button onclick="fecharCarta()" class="text-xs text-texto-suave hover:text-dourado-dark transition flex items-center gap-1 font-medium underline">
+              <i data-lucide="rotate-ccw" class="w-3.5 h-3.5"></i> Fechar carta
+            </button>
+          </div>
+
+        </div>
+
+      </div>
+
+      <p class="mt-8 text-center text-xs sm:text-sm text-texto-suave italic">
+        Fale com o seu namorado Josué para pegar a cartinha maior
+      </p>
+
+    </div>
+  </section>
+
+  <!-- ============================================================== -->
+  <!-- 7. DECLARAÇÃO FINAL & VÍDEO EM LOOP (ESTILO GIF)               -->
+  <!-- ============================================================== -->
+  <section id="declaracao" class="py-20 px-4 sm:px-6 relative bg-white/40 overflow-hidden">
+    <div class="max-w-3xl mx-auto text-center flex flex-col items-center">
+      
+      <div data-aos="fade-up" class="mb-10">
+        <div class="inline-flex items-center gap-1.5 text-dourado-dark text-xs sm:text-sm tracking-widest uppercase font-semibold mb-3">
+          <i data-lucide="heart" class="w-4 h-4 fill-dourado"></i> Para Sempre Nós
+        </div>
+        <p class="font-serif italic text-xl sm:text-2xl md:text-3xl text-texto leading-relaxed max-w-2xl mx-auto">
+          &ldquo;Obrigado por estar sempre do meu lado e por ser tão amável e carinhosa comigo! Eu te amo pra sempre ❤️&rdquo;
+        </p>
+        <div class="w-16 h-0.5 bg-dourado/60 mx-auto mt-5 rounded-full"></div>
+      </div>
+
+      <!-- Vídeo reproduzido em formato GIF (autoplay, mudo, loop contínuo) -->
+      <div data-aos="zoom-in" data-aos-delay="150" data-aos-duration="1000" class="relative group">
+        <div class="absolute -inset-2 bg-gradient-to-tr from-dourado/30 via-lavanda to-dourado/40 rounded-3xl blur-sm opacity-80"></div>
+        <div class="relative p-2 sm:p-2.5 bg-white rounded-3xl shadow-suave border border-dourado/30">
+          <div class="overflow-hidden rounded-2xl bg-creme">
+            <video
+              src="assets/video%201.mp4"
+              autoplay
+              loop
+              muted
+              playsinline
+              preload="auto"
+              aria-label="Nosso momento em movimento"
+              class="w-full max-w-[300px] sm:max-w-[360px] max-h-[70vh] rounded-2xl block pointer-events-none select-none"
+            ></video>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- ============================================================== -->
+  <!-- 8. RODAPÉ COM ASSINATURA                                       -->
+  <!-- ============================================================== -->
+  <footer class="py-16 px-4 sm:px-6 relative text-center border-t border-dourado/20 bg-creme">
+    <div class="max-w-2xl mx-auto flex flex-col items-center">
+      
+      <!-- Coração animado -->
+      <div class="w-12 h-12 rounded-full bg-lavanda flex items-center justify-center mb-6 shadow-sm">
+        <i data-lucide="heart" class="w-6 h-6 text-dourado-dark fill-dourado animate-heartbeat"></i>
+      </div>
+
+      <!-- Frase romântica de encerramento -->
+      <h3 class="font-serif text-2xl sm:text-3xl font-bold text-texto mb-3">
+        Com todo o meu amor, Josué
+      </h3>
+
+      <p class="font-serif italic text-base sm:text-lg text-dourado-dark mb-6 max-w-lg">
+        &ldquo;Que este seja apenas o primeiro de muitos capítulos da nossa história. ❤️&rdquo;
+      </p>
+
+      <!-- Informações comemorativas e data de nascimento de Renata -->
+      <div class="text-xs text-texto-suave space-y-1.5 pt-4 border-t border-dourado/15 w-full max-w-md">
+        <p>Homenagem a <strong>Renata Andrade Tavares Rogê</strong> (Nascida em 25/11/2004)</p>
+        <p>1 Ano de Namoro • minhametadinharenatinha.com.br</p>
+        <p class="text-dourado-dark font-medium mt-2">Feito com amor eterno para a minha metadinha</p>
+      </div>
+
+    </div>
+  </footer>
+
+  <!-- Botão Flutuante de Voltar ao Topo -->
+  <button 
+    id="btnTopo" 
+    onclick="window.scrollTo({top: 0, behavior: 'smooth'})" 
+    class="fixed bottom-6 right-6 p-3 rounded-full bg-white/90 backdrop-blur-md border border-dourado/30 shadow-md text-dourado-dark hover:text-texto hover:scale-110 transition duration-300 hidden z-40"
+    title="Voltar ao Topo"
+  >
+    <i data-lucide="arrow-up" class="w-5 h-5"></i>
+  </button>
+
+  <!-- ============================================================== -->
+  <!-- JAVASCRIPT PURO                                                -->
+  <!-- ============================================================== -->
+  <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+  <script>
+    // Inicialização do AOS (Animações suaves ao rolar)
+    if (typeof AOS !== 'undefined') {
+      AOS.init({
+        once: true,
+        duration: 900,
+        easing: 'ease-out-cubic'
+      });
+    }
+
+    // Inicialização dos Ícones Lucide
+    if (typeof lucide !== 'undefined') {
+      lucide.createIcons();
+    }
+
+    // -------------------------------------------------------------
+    // CONTADOR DO NOSSO AMOR (Data personalizável)
+    // -------------------------------------------------------------
+    // Início do namoro: 12 de Dezembro de 2025 às 00:00 (completa 1 ano em 12/12/2026)
+    // Nota: no JavaScript, o mês é indexado de 0 a 11 (11 = Dezembro)
+    const DATA_INICIO = new Date(2025, 11, 12, 0, 0, 0);
+
+    function atualizarContador() {
+      const agora = new Date();
+      const diffMs = agora - DATA_INICIO;
+
+      if (diffMs < 0) {
+        document.getElementById('anos').innerText = 0;
+        document.getElementById('meses').innerText = 0;
+        document.getElementById('semanas').innerText = 0;
+        document.getElementById('dias').innerText = 0;
+        document.getElementById('horas').innerText = '00';
+        document.getElementById('minutos').innerText = '00';
+        document.getElementById('segundos').innerText = '00';
+        return;
+      }
+
+      // Cálculo de calendário exato (anos, meses, dias, horas, minutos, segundos)
+      let anos = agora.getFullYear() - DATA_INICIO.getFullYear();
+      let meses = agora.getMonth() - DATA_INICIO.getMonth();
+      let dias = agora.getDate() - DATA_INICIO.getDate();
+      let horas = agora.getHours() - DATA_INICIO.getHours();
+      let minutos = agora.getMinutes() - DATA_INICIO.getMinutes();
+      let segundos = agora.getSeconds() - DATA_INICIO.getSeconds();
+
+      if (segundos < 0) {
+        segundos += 60;
+        minutos--;
+      }
+      if (minutos < 0) {
+        minutos += 60;
+        horas--;
+      }
+      if (horas < 0) {
+        horas += 24;
+        dias--;
+      }
+      if (dias < 0) {
+        const ultimoDiaMesAnterior = new Date(agora.getFullYear(), agora.getMonth(), 0).getDate();
+        dias += ultimoDiaMesAnterior;
+        meses--;
+      }
+      if (meses < 0) {
+        meses += 12;
+        anos--;
+      }
+
+      const semanas = Math.floor(dias / 7);
+      const diasRestantes = dias % 7;
+
+      // Atualiza os elementos no DOM
+      const anosFinal = Math.max(0, anos);
+      const mesesFinal = Math.max(0, meses);
+      const semanasFinal = Math.max(0, semanas);
+      const diasFinal = Math.max(0, diasRestantes);
+      const horasFinal = Math.max(0, horas);
+      const minutosFinal = Math.max(0, minutos);
+      const segundosFinal = Math.max(0, segundos);
+
+      const atualizarBloco = (id, valor, singular, plural, pad = false) => {
+        const el = document.getElementById(id);
+        if (!el) return;
+        el.innerText = pad ? String(valor).padStart(2, '0') : valor;
+        if (el.nextElementSibling) {
+          el.nextElementSibling.innerText = valor === 1 ? singular : plural;
+        }
+      };
+
+      atualizarBloco('anos', anosFinal, 'Ano', 'Anos');
+      atualizarBloco('meses', mesesFinal, 'Mês', 'Meses');
+      atualizarBloco('semanas', semanasFinal, 'Semana', 'Semanas');
+      atualizarBloco('dias', diasFinal, 'Dia', 'Dias');
+      atualizarBloco('horas', horasFinal, 'Hora', 'Horas', true);
+      atualizarBloco('minutos', minutosFinal, 'Minuto', 'Minutos', true);
+      atualizarBloco('segundos', segundosFinal, 'Segundo', 'Segundos', true);
+    }
+
+    setInterval(atualizarContador, 1000);
+    atualizarContador();
+
+    // -------------------------------------------------------------
+    // DADOS DAS 6 QUALIDADES (Nossa Essência)
+    // -------------------------------------------------------------
+    const QUALIDADES = [
+      {
+        titulo: "Carinhosa",
+        icone: "heart-handshake",
+        mensagem: "O seu abraço e o seu carinho são cura para qualquer momento. A doçura com que você cuida de mim, das pessoas que você ama e de cada detalhe da vida é o reflexo da imagem de Jesus em você."
+      },
+      {
+        titulo: "Inteligente",
+        icone: "book-open",
+        mensagem: "Não importa a situação, você sempre olha todas as possibilidades pra tirar alguma conclusão. Sua visão de mundo, e a sabedoria com que encara a vida me inspiram a ser uma pessoa melhor todos os dias."
+      },
+      {
+        titulo: "Incrível",
+        icone: "sparkles",
+        mensagem: "Você não é apenas especial; você é extraordinária. Em tudo o que você coloca as mãos, há dedicação, excelência e um amor único que só pertence a você. Tenho muito orgulho de quem você é."
+      },
+      {
+        titulo: "Companheira",
+        icone: "shield-check",
+        mensagem: "Com você, nunca me sinto sozinho. Você é meu porto seguro, minha melhor amiga, minha cúmplice de gargalhadas e minha maior torcedora. Estar ao seu lado é sinônimo de amor e segurança."
+      },
+      {
+        titulo: "Determinada",
+        icone: "target",
+        mensagem: "Quando você decide alcançar um objetivo, nada fica no seu caminho. Sua garra, foco e capacidade de lutar pelos seus sonhos são admiráveis e inspiram todos que têm a sorte de conviver com você."
+      },
+      {
+        titulo: "Iluminada",
+        icone: "sun",
+        mensagem: "Você tem o brilho de Cristo na sua vida. Onde você chega, tudo ganha cor e vida. O seu sorriso sincero é a visão mais linda e confortante que eu poderia ter todos os dias."
+      }
+    ];
+
+    function abrirModalQualidade(indice) {
+      const q = QUALIDADES[indice];
+      document.getElementById('modalTitulo').innerText = q.titulo;
+      document.getElementById('modalMensagem').innerText = q.mensagem;
+      const iconeEl = document.getElementById('modalIcone');
+      iconeEl.innerHTML = `<i data-lucide="${q.icone}" class="w-7 h-7"></i>`;
+      lucide.createIcons();
+      
+      const modal = document.getElementById('modalQualidade');
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function fecharModalQualidade() {
+      const modal = document.getElementById('modalQualidade');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+      document.body.style.overflow = '';
+    }
+
+    // Fechar modal ao clicar fora
+    document.getElementById('modalQualidade').addEventListener('click', fecharModalQualidade);
+
+    // -------------------------------------------------------------
+    // GALERIA DE FOTOS & LIGHTBOX
+    // -------------------------------------------------------------
+    const FOTOS_GALERIA = [
+      { src: "assets/foto1.jpeg", legenda: "Nosso amor brilhando no olhar" },
+      { src: "assets/foto2.jpg", legenda: "Momentos doces que guardo no coração" },
+      { src: "assets/foto3.jpeg", legenda: "A paz do seu sorriso" },
+      { src: "assets/foto5.jpg", legenda: "Cumplicidade em cada detalhe" },
+      { src: "assets/foto6.jpg", legenda: "Caminhando juntos, sempre" },
+      { src: "assets/foto7.jpg", legenda: "Minha pessoa favorita no mundo" },
+      { src: "assets/foto8.jpg", legenda: "Alegria compartilhada" },
+      { src: "assets/foto9.jpg", legenda: "A beleza do seu jeito único" },
+      { src: "assets/foto10.jpg", legenda: "Nossos encontros inesquecíveis" },
+      { src: "assets/foto11.jpg", legenda: "A certeza do amor verdadeiro" },
+      { src: "assets/foto12.jpg", legenda: "Histórias que estamos escrevendo" },
+      { src: "assets/foto13.jpg", legenda: "O melhor lugar é ao seu lado" },
+      { src: "assets/foto14.jpeg", legenda: "Cada instante contigo é especial" },
+      { src: "assets/foto15.jpg", legenda: "Sempre comemorando nós dois" },
+      { src: "assets/foto16.jpg", legenda: "Nossas memórias mais preciosas" },
+      { src: "assets/foto17.jpg", legenda: "Você ilumina tudo ao redor" },
+      { src: "assets/foto18.jpg", legenda: "Aventuras que não tem preço" },
+      { src: "assets/foto19.jpg", legenda: "A doçura dos nossos dias" },
+      { src: "assets/foto20.jpg", legenda: "1 ano com a mulher da minha vida" },
+      { src: "assets/foto21.jpg", legenda: "Meu porto seguro" },
+      { src: "assets/foto22.jpg", legenda: "Aquele abraço que cura tudo" },
+      { src: "assets/foto23.jpeg", legenda: "Minha companheira de vida" },
+      { src: "assets/foto24.jpg", legenda: "Nosso amor cresce a cada dia" },
+      { src: "assets/foto25.jpg", legenda: "Gratidão por ter você comigo" },
+      { src: "assets/foto26.jpg", legenda: "Amor para a vida toda" },
+      { src: "assets/foto27.jpg", legenda: "Sorrisos que iluminam o meu caminho" },
+      { src: "assets/foto28.jpg", legenda: "Para sempre a minha melhor escolha" },
+      { src: "assets/foto29.jpg", legenda: "Celebrando nós dois a cada instante" },
+      { src: "assets/foto30.jpg", legenda: "Nossa primeira foto juntos" }
+    ];
+
+    let fotoAtualIndex = 0;
+
+    // Renderizar Galeria
+    const gridEl = document.getElementById('galeriaGrid');
+    FOTOS_GALERIA.forEach((foto, i) => {
+      const card = document.createElement('div');
+      card.className = "group relative overflow-hidden rounded-2xl shadow-sm border border-dourado/15 aspect-[3/4] cursor-pointer bg-creme";
+      card.setAttribute('data-aos', 'fade-up');
+      card.setAttribute('data-aos-delay', (i % 6) * 50);
+      card.onclick = () => abrirLightbox(i);
+
+      card.innerHTML = `
+        <img 
+          src="${foto.src}" 
+          alt="${foto.legenda}" 
+          class="w-full h-full object-cover transform group-hover:scale-108 transition-transform duration-500 ease-out"
+          loading="lazy"
+        />
+        <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-black/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-3.5 text-white">
+          <p class="text-xs sm:text-sm font-serif italic line-clamp-2">${foto.legenda}</p>
+          <div class="flex items-center gap-1 text-[11px] text-dourado-light mt-1">
+            <i data-lucide="zoom-in" class="w-3.5 h-3.5"></i>
+            <span>Ampliar</span>
+          </div>
+        </div>
+      `;
+      gridEl.appendChild(card);
+    });
+
+    function abrirLightbox(index) {
+      fotoAtualIndex = index;
+      atualizarImagemLightbox();
+      const modal = document.getElementById('lightboxModal');
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+      document.body.style.overflow = 'hidden';
+      lucide.createIcons();
+    }
+
+    function fecharLightbox() {
+      const modal = document.getElementById('lightboxModal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+      document.body.style.overflow = '';
+    }
+
+    function atualizarImagemLightbox() {
+      const foto = FOTOS_GALERIA[fotoAtualIndex];
+      const img = document.getElementById('lightboxImg');
+      img.src = foto.src;
+      document.getElementById('lightboxLegenda').innerText = foto.legenda;
+      document.getElementById('lightboxContador').innerText = `${fotoAtualIndex + 1} de ${FOTOS_GALERIA.length}`;
+    }
+
+    function proximaFoto() {
+      fotoAtualIndex = (fotoAtualIndex + 1) % FOTOS_GALERIA.length;
+      atualizarImagemLightbox();
+    }
+
+    function fotoAnterior() {
+      fotoAtualIndex = (fotoAtualIndex - 1 + FOTOS_GALERIA.length) % FOTOS_GALERIA.length;
+      atualizarImagemLightbox();
+    }
+
+    // Teclas de atalho para navegação
+    window.addEventListener('keydown', (e) => {
+      const modal = document.getElementById('lightboxModal');
+      if (!modal.classList.contains('hidden')) {
+        if (e.key === 'Escape') fecharLightbox();
+        if (e.key === 'ArrowRight') proximaFoto();
+        if (e.key === 'ArrowLeft') fotoAnterior();
+      }
+    });
+
+    // Suporte a gestos touch (swipe) no mobile
+    let touchStartX = 0;
+    let touchEndX = 0;
+    const lightboxModalEl = document.getElementById('lightboxModal');
+
+    lightboxModalEl.addEventListener('touchstart', (e) => {
+      touchStartX = e.changedTouches[0].screenX;
+    }, false);
+
+    lightboxModalEl.addEventListener('touchend', (e) => {
+      touchEndX = e.changedTouches[0].screenX;
+      handleGesture();
+    }, false);
+
+    function handleGesture() {
+      if (touchEndX < touchStartX - 40) proximaFoto();
+      if (touchEndX > touchStartX + 40) fotoAnterior();
+    }
+
+    // Fechar lightbox ao clicar fora da imagem
+    lightboxModalEl.addEventListener('click', (e) => {
+      if (e.target.id === 'lightboxModal') {
+        fecharLightbox();
+      }
+    });
+
+    // -------------------------------------------------------------
+    // ANIMAÇÃO DA CARTA PESSOAL (Envelope)
+    // -------------------------------------------------------------
+    function abrirCarta() {
+      const envCard = document.getElementById('envelopeCard');
+      const cartaAberta = document.getElementById('cartaAberta');
+
+      envCard.classList.add('opacity-0', 'scale-95');
+      setTimeout(() => {
+        envCard.classList.add('hidden');
+        cartaAberta.classList.remove('hidden');
+        cartaAberta.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      }, 300);
+    }
+
+    function fecharCarta() {
+      const envCard = document.getElementById('envelopeCard');
+      const cartaAberta = document.getElementById('cartaAberta');
+
+      cartaAberta.classList.add('hidden');
+      envCard.classList.remove('hidden', 'opacity-0', 'scale-95');
+      envCard.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    }
+
+    // -------------------------------------------------------------
+    // BOTÃO VOLTAR AO TOPO
+    // -------------------------------------------------------------
+    const btnTopo = document.getElementById('btnTopo');
+    window.addEventListener('scroll', () => {
+      if (window.scrollY > 400) {
+        btnTopo.classList.remove('hidden');
+      } else {
+        btnTopo.classList.add('hidden');
+      }
+    });
+  </script>
+</body>
+</html>
